@@ -1,0 +1,290 @@
+{
+  "nav": {
+    "about": "Hakkımda",
+    "experience": "Deneyim",
+    "projects": "Projeler",
+    "skills": "Yetenekler",
+    "certifications": "Sertifikalar",
+    "education": "Eğitim",
+    "contact": "İletişim"
+  },
+  "hero": {
+    "greeting": "Merhaba, Ben",
+    "name": "Ömer Şükrü Varol",
+    "title": "Mekatronik Mühendisi | Ar-Ge Mühendisi",
+    "subtitle": "Endüstriyel AI, Bilgisayar Görüşü ve Gömülü Sistemler",
+    "description": "Endüstriyel AI, Bilgisayar Görüşü ve Gömülü Sistemler alanında deneyimli Ar-Ge Mühendisi. 150ms altı gecikme süresine sahip üretime hazır ML modelleri, GCP üzerinde bulut-yerel çözümler ve uçtan uca mobil uygulamalar geliştiriyorum — donanım ile akıllı yazılım arasında köprü kuruyorum.",
+    "cta_projects": "Projelerimi Gör",
+    "cta_contact": "İletişime Geç",
+    "download_cv": "CV İndir",
+    "scroll_hint": "Keşfetmek için kaydır"
+  },
+  "highlights": {
+    "title": "Ne Yapıyorum",
+    "subtitle": "Akıllı yazılım ile gerçek dünya donanımı arasında köprü kuruyorum.",
+    "items": [
+      {
+        "icon": "brain",
+        "title": "Endüstriyel AI & ML",
+        "description": "PyTorch ile üretime hazır ML pipeline'ları — akustik hata tespitinden edge cihazlarda gerçek zamanlı görsel incelemeye."
+      },
+      {
+        "icon": "eye",
+        "title": "Bilgisayar Görüşü",
+        "description": "Jetson Nano ve RPi üzerinde YOLO tabanlı tespit & takip sistemleri, endüstriyel kalite kontrol için 20k+ görüntü veri seti yönetimi."
+      },
+      {
+        "icon": "cpu",
+        "title": "Gömülü Sistemler",
+        "description": "Sensör füzyon algoritmaları, ISR tabanlı ölçüm cihazları ve ±2cm doğrulukla donanım-tetiklemeli senkronizasyon tasarımı."
+      },
+      {
+        "icon": "cloud",
+        "title": "Bulut Mimarisi",
+        "description": "Cloud Run, Cloud SQL ve Docker ile sunucusuz GCP çözümleri — %99.9 çalışma süresi ve %35 maliyet düşüşü."
+      }
+    ]
+  },
+  "about": {
+    "title": "Hakkımda",
+    "p1": "İstanbul Bilgi Üniversitesi Mekatronik Mühendisliği mezunuyum, şu anda FarmaKod'da Ar-Ge Mühendisi olarak çalışıyorum. İşim endüstriyel yapay zeka, bilgisayar görüşü ve gömülü sistemlerin kesişiminde — algoritmaların fiziksel donanımla buluştuğu yerde.",
+    "p2": "2023'ten bu yana günde 1000+ ürün işleyen akustik rezonans tabanlı kalite kontrol sistemleri geliştiriyor, edge cihazlarda YOLO tabanlı görsel inceleme sistemi kuruyor ve maliyeti %35 düşüren tam kapsamlı bir GCP bulut migrasyonunu yönetiyorum.",
+    "p3": "Python, PyTorch, C/C++, Swift ve Flutter ile uçtan uca ürünler geliştiren, mekatronik temelli bir mühendisim. En iyi mühendisliğin, sensörden buluta tüm yığını anladığınızda ortaya çıktığına inanıyorum.",
+    "p4": "Kod yazmadığım zamanlarda 3D baskı deneyleri yapıyor, hobi elektroniği projeleri üretiyor veya en güncel AI araştırma makalelerini keşfediyorum. Merak ve karmaşık sistemleri gerçek dünyada güvenilir şekilde çalıştırma zorluğu beni motive ediyor.",
+    "location": "İstanbul, Türkiye",
+    "experience_years": "3+ Yıl Deneyim",
+    "focus": "Endüstriyel AI & Gömülü Sistemler",
+    "stat_years": "Yıl",
+    "stat_projects": "Proje",
+    "stat_accuracy": "Doğruluk",
+    "stat_latency": "Gecikme",
+    "stat_images": "İşlenen Görüntü",
+    "stat_uptime": "Çalışma Süresi"
+  },
+  "experience": {
+    "title": "Deneyim",
+    "subtitle": "Mühendislik ve yazılım geliştirme alanındaki profesyonel yolculuğum.",
+    "jobs": [
+      {
+        "company": "FarmaKod",
+        "position": "Ar-Ge Mühendisi - Endüstriyel Yazılım & AI",
+        "location": "İstanbul, Türkiye",
+        "period": "2023 — Devam Ediyor",
+        "responsibilities": [
+          "Akustik Rezonans Kalite Kontrol: Pnömatik uyarım ve IEPE sensörlerle NDT sistemi tasarladı. Gerçek zamanlı FFT/STFT sinyal işleme hattı ve PyTorch tabanlı hata tespiti — <150ms gecikme, üretim hattında %95+ doğruluk",
+          "Bilgisayar Görüşü & Edge AI: Jetson Nano ve RPi üzerinde YOLO tabanlı nesne tespiti/takip sistemleri kurdu. 20k+ etiketli görüntü veri hattı oluşturdu — gömülü donanımda 40 FPS çıkarım",
+          "GCP Bulut Migrasyonu: PHP sosyal platformu Google Cloud'a tam kapsamlı taşıdı. Cloud Run ve Cloud SQL ile sunucusuz mimari — %99.9 çalışma süresi, %35 maliyet düşüşü, sıfır kesinti dağıtımı",
+          "Endüstriyel IoT: Kalman filtreleme ile GPS/IMU sensör füzyon algoritmaları. Donanım-tetiklemeli senkronizasyon protokolleri ile mobil robotik için ±2cm konumlama doğruluğu"
+        ],
+        "technologies": ["Python", "PyTorch", "YOLO", "OpenCV", "GCP", "Docker", "Jetson Nano", "C/C++", "FFT/STFT"]
+      },
+      {
+        "company": "Turali Group",
+        "position": "Backend Geliştirici Stajyeri",
+        "location": "İstanbul, Türkiye",
+        "period": "2022",
+        "responsibilities": [
+          "C# .NET ve MSSQL ile dahili iş uygulamaları için kurumsal backend sistemleri geliştirdi",
+          "Veritabanı sorgularını ve stored procedure'ları optimize ederek ortalama yanıt süresini %30 azalttı",
+          "MVC tasarım desenleri uyguladı ve ölçeklenebilir web uygulamaları için RESTful API'ler geliştirdi",
+          "Kıdemli geliştirme ekibi ile kod incelemesi ve çevik sprint planlamasına katıldı"
+        ],
+        "technologies": ["C#", ".NET", "MSSQL", "MVC", "REST API"]
+      },
+      {
+        "company": "SFS Software & ICT",
+        "position": "Full Stack Geliştirici Stajyeri",
+        "location": "İstanbul, Türkiye",
+        "period": "2021 — 2022",
+        "responsibilities": [
+          "HTML/CSS/JavaScript frontend ve C# .NET backend ile responsive web uygulamaları geliştirdi",
+          "İlişkisel veritabanı şemaları tasarladı ve MSSQL ile CRUD operasyonları uyguladı",
+          "MVC mimarisi, RESTful API'ler ve Git ile versiyon kontrolü konusunda uygulamalı deneyim kazandı",
+          "Manuel raporlama süreçlerini otomatikleştiren 3 dahili araç teslim etti"
+        ],
+        "technologies": ["HTML", "CSS", "JavaScript", "C#", ".NET", "Git"]
+      }
+    ]
+  },
+  "projects": {
+    "title": "Projeler",
+    "subtitle": "AI destekli uygulamalardan gömülü donanıma — inşa ettiğim projelerden bir seçki.",
+    "items": [
+      {
+        "title": "EmojiTalks — AI Destekli Dil Öğrenme",
+        "year": "2025",
+        "description": "Sıfırdan tasarlanıp yayınlanan iOS uygulaması. Claude API ile bağlama duyarlı hikaye üretimi ve CEFR seviyelerine göre gerçek zamanlı dil analizi. Firebase altyapısı, RevenueCat ile abonelik yönetimi, seri ve başarı sistemi ile oyunlaştırma motoru.",
+        "technologies": ["Flutter", "Firebase", "Claude API", "RevenueCat", "SwiftUI"],
+        "category": "mobile",
+        "highlight": "App Store'da Yayında"
+      },
+      {
+        "title": "Akustik Rezonans Kalite Kontrol",
+        "year": "2023 — Devam",
+        "description": "Endüstriyel üretim hattı için tahribatsız test: pnömatik çekiç uyarımı → IEPE mikrofon → gerçek zamanlı FFT/STFT → PyTorch ML sınıflandırma. Günde 1000+ ürün, %95+ hata tespit doğruluğu. Fabrika ortamında özel GUI ile dağıtıldı.",
+        "technologies": ["Python", "PyTorch", "FFT/STFT", "Sinyal İşleme", "Qt GUI"],
+        "category": "ai",
+        "highlight": "Üretimde aktif"
+      },
+      {
+        "title": "Edge AI Görsel İnceleme Sistemi",
+        "year": "2024",
+        "description": "Jetson Nano üzerinde YOLO nesne tespiti ile gerçek zamanlı görsel kalite inceleme. 20k+ etiketli görüntü ile özel eğitim pipeline'ı, otomatik veri seti yönetimi ve 40 FPS çıkarım. Otomatik ret/geçir kararları için endüstriyel PLC entegrasyonu.",
+        "technologies": ["YOLO", "Jetson Nano", "OpenCV", "TensorRT", "Python"],
+        "category": "ai",
+        "highlight": "Edge'de 40 FPS"
+      },
+      {
+        "title": "GCP Bulut Platform Migrasyonu",
+        "year": "2024",
+        "description": "Legacy PHP sosyal platformun Google Cloud'a uçtan uca migrasyonu. Cloud Run, Cloud SQL ve Cloud Storage ile mikroservis mimarisi. CI/CD pipeline, yük dengeleme ve otomatik ölçekleme. %99.9 çalışma süresi, %35 altyapı maliyeti düşüşü.",
+        "technologies": ["GCP", "Cloud Run", "Cloud SQL", "Docker", "CI/CD", "Terraform"],
+        "category": "cloud",
+        "highlight": "%35 maliyet düşüşü"
+      },
+      {
+        "title": "Radyasyon Algılama Cihazı",
+        "year": "2023",
+        "description": "ESP32 ve özel Geiger-Müller sensör modülü ile taşınabilir μSv/h ölçer. ISR tabanlı darbe sayımı, sıcaklık kompanzasyonu, çok seviyeli doz alarmları, OLED ekran ve 3D baskılı IP65 muhafaza. Üniversite laboratuvarları ve hastane radyoloji bölümlerinde doğrulandı.",
+        "technologies": ["ESP32", "Geiger Sayacı", "Gömülü C", "3D CAD", "PCB Tasarım"],
+        "category": "embedded",
+        "highlight": "Sahada doğrulanmış"
+      },
+      {
+        "title": "Mutlak Konumlama Algoritması",
+        "year": "2023",
+        "description": "Mobil robotik için düşük maliyetli GPS/IMU sensör füzyon algoritması (Bitirme Projesi). Pahalı GNSS sensörlerin yerine ±2cm doğrulukla tahmin algoritmaları. Genişletilmiş Kalman filtreleme ve C/C++ ile durum tahmini, MATLAB/Simulink simülasyonu ve doğrulaması.",
+        "technologies": ["C/C++", "Kalman Filtresi", "MATLAB/Simulink", "Sensör Füzyonu", "ROS"],
+        "category": "research",
+        "highlight": "±2cm doğruluk"
+      }
+    ]
+  },
+  "skills": {
+    "title": "Teknik Yetenekler",
+    "subtitle": "Günlük olarak çalıştığım teknolojiler ve araçlar.",
+    "categories": [
+      {
+        "name": "AI / Makine Öğrenmesi",
+        "icon": "brain",
+        "items": ["PyTorch", "TensorFlow", "YOLO", "CNN Mimarileri", "OpenCV", "Görüntü İşleme", "Claude API", "Prompt Mühendisliği", "TensorRT", "ONNX"]
+      },
+      {
+        "name": "Programlama Dilleri",
+        "icon": "code",
+        "items": ["Python", "C/C++", "Swift", "Dart/Flutter", "C#", "Java", "MATLAB/Simulink", "Bash", "SQL", "JavaScript"]
+      },
+      {
+        "name": "Bulut & DevOps",
+        "icon": "cloud",
+        "items": ["GCP Cloud Run", "Cloud SQL", "Cloud Storage", "IAM", "Docker", "Git", "Linux", "CI/CD", "Terraform", "Nginx"]
+      },
+      {
+        "name": "Gömülü Sistemler",
+        "icon": "cpu",
+        "items": ["IEPE Sensörler", "Raspberry Pi", "Arduino", "ESP32", "Jetson Nano", "UART", "SPI", "I2C", "PCB Tasarım", "3D Baskı"]
+      },
+      {
+        "name": "Sinyal İşleme",
+        "icon": "activity",
+        "items": ["FFT", "STFT", "Dijital Filtreleme", "Gerçek Zamanlı Ses İşleme", "Spektral Analiz", "Kalman Filtreleme"]
+      },
+      {
+        "name": "Mobil Geliştirme",
+        "icon": "smartphone",
+        "items": ["Swift", "SwiftUI", "Flutter", "Firebase", "RevenueCat", "Push Notifications", "Core Data", "App Store Dağıtımı"]
+      },
+      {
+        "name": "Veritabanı & Depolama",
+        "icon": "database",
+        "items": ["MSSQL", "PostgreSQL", "Firebase Firestore", "Cloud SQL", "Redis", "SQLite"]
+      }
+    ]
+  },
+  "certifications": {
+    "title": "Sertifikalar & Kurslar",
+    "subtitle": "Sürekli öğrenme, mühendislik felsefemim temel bir parçası.",
+    "items": [
+      {
+        "title": "Deep Learning Uzmanlığı",
+        "issuer": "deeplearning.ai / Coursera",
+        "year": "2024",
+        "icon": "brain"
+      },
+      {
+        "title": "Google Cloud Associate Cloud Engineer",
+        "issuer": "Google Cloud",
+        "year": "2024",
+        "icon": "cloud"
+      },
+      {
+        "title": "YOLO Nesne Tespiti — İleri Seviye",
+        "issuer": "Ultralytics / Udemy",
+        "year": "2023",
+        "icon": "eye"
+      },
+      {
+        "title": "Gömülü Sistemler Programlama",
+        "issuer": "University of Colorado / Coursera",
+        "year": "2023",
+        "icon": "cpu"
+      },
+      {
+        "title": "iOS & Swift — Tam Kapsamlı Geliştirici",
+        "issuer": "Udemy",
+        "year": "2024",
+        "icon": "smartphone"
+      },
+      {
+        "title": "Sinyal İşleme & FFT Analizi",
+        "issuer": "MathWorks",
+        "year": "2023",
+        "icon": "activity"
+      }
+    ]
+  },
+  "education": {
+    "title": "Eğitim",
+    "degree": "Mekatronik Mühendisliği Lisans",
+    "school": "İstanbul Bilgi Üniversitesi",
+    "faculty": "Mühendislik ve Doğa Bilimleri Fakültesi (%100 İngilizce)",
+    "period": "2018 — 2023",
+    "gpa": "GNO: 3.2 / 4.0",
+    "coursework": "Kontrol Sistemleri Tasarımı, Hareket Kontrolü, Robotik Sistemler, Bulut Bilişim, Nesne Yönelimli Programlama (C++/Java), Matematiksel Modelleme, Algoritmalar & Veri Yapıları, Dijital Sinyal İşleme, Makine Öğrenmesi Temelleri",
+    "senior_project": "Bitirme Projesi: GPS/IMU sensör füzyonu ile düşük maliyetli mutlak konumlama (±2cm doğruluk)",
+    "languages_title": "Dil Yetkinlikleri",
+    "languages": [
+      { "name": "Türkçe", "level": "Anadil", "percent": 100 },
+      { "name": "İngilizce", "level": "İleri Orta (B2+)", "percent": 75 },
+      { "name": "Almanca", "level": "Başlangıç (A1)", "percent": 15 }
+    ]
+  },
+  "contact": {
+    "title": "Birlikte Çalışalım",
+    "description": "Bir proje fikriniz, iş birliği teklifiniz mi var, yoksa sadece mühendislik konuşmak mı istiyorsunuz? İlginç sohbetlere ve yeni zorluklara her zaman açığım.",
+    "name_label": "Adınız",
+    "name_placeholder": "Adınızı girin",
+    "email_label": "E-posta",
+    "email_placeholder": "E-posta adresinizi girin",
+    "subject_label": "Konu",
+    "subject_placeholder": "Ne hakkında?",
+    "message_label": "Mesaj",
+    "message_placeholder": "Projeniz veya fikriniz hakkında bilgi verin...",
+    "send": "Gönder",
+    "success": "Mesaj başarıyla gönderildi! En kısa sürede dönüş yapacağım.",
+    "error_required": "Bu alan zorunludur",
+    "error_email": "Geçerli bir e-posta adresi girin",
+    "location": "İstanbul, Türkiye",
+    "phone": "+90 501 351 9882",
+    "email": "omersukruvarol@gmail.com",
+    "availability": "Freelance & iş birliğine açık"
+  },
+  "footer": {
+    "rights": "Tüm hakları saklıdır.",
+    "built_with": "React, Framer Motion ve bol kahve ile yapıldı",
+    "tagline": "Geleceği mühendislik ile inşa ediyorum, birer algoritma ile."
+  },
+  "common": {
+    "switch_lang": "EN"
+  }
+}

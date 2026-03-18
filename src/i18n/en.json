@@ -1,0 +1,290 @@
+{
+  "nav": {
+    "about": "About",
+    "experience": "Experience",
+    "projects": "Projects",
+    "skills": "Skills",
+    "certifications": "Certifications",
+    "education": "Education",
+    "contact": "Contact"
+  },
+  "hero": {
+    "greeting": "Hello, I'm",
+    "name": "Ömer Şükrü Varol",
+    "title": "Mechatronics Engineer | R&D Engineer",
+    "subtitle": "Industrial AI, Computer Vision & Embedded Systems",
+    "description": "Experienced R&D Engineer specializing in Industrial AI, Computer Vision, and Embedded Systems. I deploy production-ready ML models with sub-150ms latency, architect cloud-native solutions on GCP, and build end-to-end mobile applications — bridging the gap between hardware and intelligent software.",
+    "cta_projects": "View Projects",
+    "cta_contact": "Get In Touch",
+    "download_cv": "Download CV",
+    "scroll_hint": "Scroll to explore"
+  },
+  "highlights": {
+    "title": "What I Do",
+    "subtitle": "Bridging the gap between intelligent software and real-world hardware.",
+    "items": [
+      {
+        "icon": "brain",
+        "title": "Industrial AI & ML",
+        "description": "Building production-ready ML pipelines with PyTorch — from acoustic defect detection to real-time visual inspection on edge devices."
+      },
+      {
+        "icon": "eye",
+        "title": "Computer Vision",
+        "description": "Deploying YOLO-based detection & tracking systems on Jetson Nano and RPi, managing 20k+ image datasets for industrial quality control."
+      },
+      {
+        "icon": "cpu",
+        "title": "Embedded Systems",
+        "description": "Designing sensor fusion algorithms, ISR-driven measurement devices, and hardware-trigger synchronization with ±2cm accuracy."
+      },
+      {
+        "icon": "cloud",
+        "title": "Cloud Architecture",
+        "description": "Architecting serverless GCP solutions with Cloud Run, Cloud SQL, and Docker — achieving 99.9% uptime with 35% cost reduction."
+      }
+    ]
+  },
+  "about": {
+    "title": "About Me",
+    "p1": "I'm a Mechatronics Engineering graduate from Istanbul Bilgi University, currently working as an R&D Engineer at FarmaKod. My work sits at the intersection of industrial AI, computer vision, and embedded systems — where algorithms meet physical hardware.",
+    "p2": "Since 2023, I've been developing acoustic resonance-based quality control systems that process 1000+ units daily, deploying YOLO-based visual inspection on edge devices, and leading a full GCP cloud migration that cut costs by 35%.",
+    "p3": "I'm a mechatronics-grounded engineer who builds end-to-end products with Python, PyTorch, C/C++, Swift, and Flutter — thinking across both software and hardware. I believe the best engineering happens when you understand the full stack, from sensor to cloud.",
+    "p4": "When I'm not coding, you'll find me experimenting with 3D printing, building hobby electronics projects, or exploring the latest in AI research papers. I'm driven by curiosity and the challenge of making complex systems work reliably in the real world.",
+    "location": "Istanbul, Turkey",
+    "experience_years": "3+ Years Experience",
+    "focus": "Industrial AI & Embedded Systems",
+    "stat_years": "Years",
+    "stat_projects": "Projects",
+    "stat_accuracy": "Accuracy",
+    "stat_latency": "Latency",
+    "stat_images": "Images Processed",
+    "stat_uptime": "Uptime"
+  },
+  "experience": {
+    "title": "Experience",
+    "subtitle": "My professional journey in engineering and software development.",
+    "jobs": [
+      {
+        "company": "FarmaKod",
+        "position": "R&D Engineer - Industrial Software & AI",
+        "location": "Istanbul, Turkey",
+        "period": "2023 — Present",
+        "responsibilities": [
+          "Acoustic Resonance QC Systems: Architected NDT system using pneumatic excitation and IEPE sensors. Developed real-time FFT/STFT signal processing pipeline and PyTorch-based defect detection — <150ms latency, 95%+ accuracy on production line",
+          "Computer Vision & Edge AI: Deployed YOLO-based object detection/tracking on edge devices (Jetson Nano, RPi). Built & managed dataset pipeline for 20k+ annotated images — 40 FPS inference on embedded hardware",
+          "GCP Cloud Migration: Led full migration of PHP social platform to Google Cloud. Designed serverless architecture using Cloud Run and Cloud SQL — 99.9% uptime, 35% cost reduction, zero-downtime deployment",
+          "Industrial IoT Solutions: Engineered GPS/IMU sensor fusion algorithms with Kalman filtering. Implemented hardware-trigger synchronization protocols achieving ±2cm positioning accuracy for mobile robotics"
+        ],
+        "technologies": ["Python", "PyTorch", "YOLO", "OpenCV", "GCP", "Docker", "Jetson Nano", "C/C++", "FFT/STFT"]
+      },
+      {
+        "company": "Turali Group",
+        "position": "Backend Developer Intern",
+        "location": "Istanbul, Turkey",
+        "period": "2022",
+        "responsibilities": [
+          "Developed enterprise backend systems using C# .NET and MSSQL for internal business applications",
+          "Optimized database queries and stored procedures, reducing average response time by 30%",
+          "Implemented MVC design patterns and built RESTful APIs for scalable web applications",
+          "Participated in code reviews and agile sprint planning with senior development team"
+        ],
+        "technologies": ["C#", ".NET", "MSSQL", "MVC", "REST API"]
+      },
+      {
+        "company": "SFS Software & ICT",
+        "position": "Full Stack Developer Intern",
+        "location": "Istanbul, Turkey",
+        "period": "2021 — 2022",
+        "responsibilities": [
+          "Built responsive web applications using HTML/CSS/JavaScript frontend and C# .NET backend",
+          "Designed relational database schemas and implemented CRUD operations with MSSQL",
+          "Gained hands-on experience with MVC architecture, RESTful APIs, and version control with Git",
+          "Delivered 3 internal tools that automated manual reporting processes"
+        ],
+        "technologies": ["HTML", "CSS", "JavaScript", "C#", ".NET", "Git"]
+      }
+    ]
+  },
+  "projects": {
+    "title": "Projects",
+    "subtitle": "A selection of projects I've built — from AI-powered apps to embedded hardware.",
+    "items": [
+      {
+        "title": "EmojiTalks — AI-Powered Language Learning",
+        "year": "2025",
+        "description": "End-to-end iOS application designed and shipped from scratch. Claude API integration for context-aware story generation and real-time language analysis tailored to CEFR proficiency levels. Firebase backend, RevenueCat subscription management, gamification engine with streaks and achievements.",
+        "technologies": ["Flutter", "Firebase", "Claude API", "RevenueCat", "SwiftUI"],
+        "category": "mobile",
+        "highlight": "Live on App Store"
+      },
+      {
+        "title": "Acoustic Resonance QC System",
+        "year": "2023 — Present",
+        "description": "Non-destructive testing for industrial production lines: pneumatic hammer excitation → IEPE microphone capture → real-time FFT/STFT analysis → PyTorch ML classification. Processing 1000+ units/day with 95%+ defect detection accuracy. Deployed on factory floor with custom GUI.",
+        "technologies": ["Python", "PyTorch", "FFT/STFT", "Signal Processing", "Qt GUI"],
+        "category": "ai",
+        "highlight": "Production deployed"
+      },
+      {
+        "title": "Edge AI Visual Inspection",
+        "year": "2024",
+        "description": "Real-time visual quality inspection system running YOLO object detection on Jetson Nano. Custom training pipeline with 20k+ annotated images, automated dataset management, and 40 FPS inference. Integrated with industrial PLC for automated reject/pass decisions.",
+        "technologies": ["YOLO", "Jetson Nano", "OpenCV", "TensorRT", "Python"],
+        "category": "ai",
+        "highlight": "40 FPS on edge"
+      },
+      {
+        "title": "GCP Cloud Platform Migration",
+        "year": "2024",
+        "description": "Led end-to-end migration of legacy PHP social platform to Google Cloud. Designed microservices architecture with Cloud Run, Cloud SQL, and Cloud Storage. Implemented CI/CD pipeline, load balancing, and auto-scaling. Achieved 99.9% uptime with 35% infrastructure cost reduction.",
+        "technologies": ["GCP", "Cloud Run", "Cloud SQL", "Docker", "CI/CD", "Terraform"],
+        "category": "cloud",
+        "highlight": "35% cost reduction"
+      },
+      {
+        "title": "Radiation Detection Device",
+        "year": "2023",
+        "description": "Handheld μSv/h meter using ESP32 and custom Geiger-Müller sensor module. ISR-driven pulse counting with temperature compensation, multi-level dose alarms, OLED display, and 3D-printed IP65 enclosure. Validated at university labs and hospital radiology departments.",
+        "technologies": ["ESP32", "Geiger Counter", "Embedded C", "3D CAD", "PCB Design"],
+        "category": "embedded",
+        "highlight": "Field validated"
+      },
+      {
+        "title": "Absolute Localization Algorithm",
+        "year": "2023",
+        "description": "Low-cost GPS/IMU sensor fusion algorithm for mobile robotics (Senior Project). Replaced expensive GNSS sensors with prediction algorithms achieving ±2cm accuracy. Extended Kalman filtering and state estimation in C/C++, simulated and validated using MATLAB/Simulink.",
+        "technologies": ["C/C++", "Kalman Filter", "MATLAB/Simulink", "Sensor Fusion", "ROS"],
+        "category": "research",
+        "highlight": "±2cm accuracy"
+      }
+    ]
+  },
+  "skills": {
+    "title": "Technical Skills",
+    "subtitle": "Technologies and tools I work with daily.",
+    "categories": [
+      {
+        "name": "AI / Machine Learning",
+        "icon": "brain",
+        "items": ["PyTorch", "TensorFlow", "YOLO", "CNN Architectures", "OpenCV", "Image Processing", "Claude API", "Prompt Engineering", "TensorRT", "ONNX"]
+      },
+      {
+        "name": "Programming Languages",
+        "icon": "code",
+        "items": ["Python", "C/C++", "Swift", "Dart/Flutter", "C#", "Java", "MATLAB/Simulink", "Bash", "SQL", "JavaScript"]
+      },
+      {
+        "name": "Cloud & DevOps",
+        "icon": "cloud",
+        "items": ["GCP Cloud Run", "Cloud SQL", "Cloud Storage", "IAM", "Docker", "Git", "Linux", "CI/CD", "Terraform", "Nginx"]
+      },
+      {
+        "name": "Embedded Systems",
+        "icon": "cpu",
+        "items": ["IEPE Sensors", "Raspberry Pi", "Arduino", "ESP32", "Jetson Nano", "UART", "SPI", "I2C", "PCB Design", "3D Printing"]
+      },
+      {
+        "name": "Signal Processing",
+        "icon": "activity",
+        "items": ["FFT", "STFT", "Digital Filtering", "Real-time Audio Processing", "Spectral Analysis", "Kalman Filtering"]
+      },
+      {
+        "name": "Mobile Development",
+        "icon": "smartphone",
+        "items": ["Swift", "SwiftUI", "Flutter", "Firebase", "RevenueCat", "Push Notifications", "Core Data", "App Store Deployment"]
+      },
+      {
+        "name": "Database & Storage",
+        "icon": "database",
+        "items": ["MSSQL", "PostgreSQL", "Firebase Firestore", "Cloud SQL", "Redis", "SQLite"]
+      }
+    ]
+  },
+  "certifications": {
+    "title": "Certifications & Courses",
+    "subtitle": "Continuous learning is a core part of my engineering philosophy.",
+    "items": [
+      {
+        "title": "Deep Learning Specialization",
+        "issuer": "deeplearning.ai / Coursera",
+        "year": "2024",
+        "icon": "brain"
+      },
+      {
+        "title": "Google Cloud Associate Cloud Engineer",
+        "issuer": "Google Cloud",
+        "year": "2024",
+        "icon": "cloud"
+      },
+      {
+        "title": "YOLO Object Detection — Advanced",
+        "issuer": "Ultralytics / Udemy",
+        "year": "2023",
+        "icon": "eye"
+      },
+      {
+        "title": "Embedded Systems Programming",
+        "issuer": "University of Colorado / Coursera",
+        "year": "2023",
+        "icon": "cpu"
+      },
+      {
+        "title": "iOS & Swift — The Complete Developer",
+        "issuer": "Udemy",
+        "year": "2024",
+        "icon": "smartphone"
+      },
+      {
+        "title": "Signal Processing & FFT Analysis",
+        "issuer": "MathWorks",
+        "year": "2023",
+        "icon": "activity"
+      }
+    ]
+  },
+  "education": {
+    "title": "Education",
+    "degree": "BSc. Mechatronics Engineering",
+    "school": "Istanbul Bilgi University",
+    "faculty": "Faculty of Engineering and Natural Sciences (100% English)",
+    "period": "2018 — 2023",
+    "gpa": "GPA: 3.2 / 4.0",
+    "coursework": "Control Systems Design, Motion Control, Robotic Systems, Cloud Computing, Object-Oriented Programming (C++/Java), Mathematical Modeling, Algorithms & Data Structures, Digital Signal Processing, Machine Learning Fundamentals",
+    "senior_project": "Senior Project: Low-cost absolute localization using GPS/IMU sensor fusion (±2cm accuracy)",
+    "languages_title": "Language Proficiency",
+    "languages": [
+      { "name": "Turkish", "level": "Native", "percent": 100 },
+      { "name": "English", "level": "Upper Intermediate (B2+)", "percent": 75 },
+      { "name": "German", "level": "Beginner (A1)", "percent": 15 }
+    ]
+  },
+  "contact": {
+    "title": "Let's Work Together",
+    "description": "Have a project idea, a collaboration proposal, or just want to talk engineering? I'm always open to interesting conversations and new challenges.",
+    "name_label": "Your Name",
+    "name_placeholder": "Enter your name",
+    "email_label": "Email",
+    "email_placeholder": "Enter your email",
+    "subject_label": "Subject",
+    "subject_placeholder": "What's this about?",
+    "message_label": "Message",
+    "message_placeholder": "Tell me about your project or idea...",
+    "send": "Send Message",
+    "success": "Message sent successfully! I'll get back to you soon.",
+    "error_required": "This field is required",
+    "error_email": "Please enter a valid email address",
+    "location": "Istanbul, Turkey",
+    "phone": "+90 501 351 9882",
+    "email": "omersukruvarol@gmail.com",
+    "availability": "Currently open to freelance & collaboration"
+  },
+  "footer": {
+    "rights": "All rights reserved.",
+    "built_with": "Built with React, Framer Motion & lots of coffee",
+    "tagline": "Engineering the future, one algorithm at a time."
+  },
+  "common": {
+    "switch_lang": "TR"
+  }
+}
